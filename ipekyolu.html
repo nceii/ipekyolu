@@ -9,12 +9,22 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      background: #29272b;
+      background: #29272b radial-gradient(circle at 80% -10%, #4a3a45 0%, #29272b 45%) no-repeat;
       color: #f7f2f4;
       font-family: Arial, sans-serif;
       line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #f4b5ca;
+      outline-offset: 3px;
     }
 
     .banner {
@@ -47,13 +57,17 @@
     }
 
     .menu a {
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
       color: #e2dce0;
       font-size: 14px;
       text-decoration: none;
+      transition: color 0.2s, border-color 0.2s;
     }
 
     .menu a:hover {
       color: #f4b5ca;
+      border-bottom-color: #f4b5ca;
     }
 
     .kutu {
@@ -61,6 +75,7 @@
       margin: 0 auto;
     }
 
+ 
     .hero {
       padding: 66px 0 54px;
       display: flex;
@@ -99,12 +114,19 @@
 
     .button {
       display: inline-block;
-      padding: 11px 20px;
-      border-radius: 7px;
+      padding: 12px 22px;
+      border-radius: 8px;
       background: #e9a9bf;
       color: #29272b;
       font-weight: bold;
       text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .button:hover {
+      background: #f4b5ca;
+      box-shadow: 0 8px 20px rgba(244, 181, 202, 0.25);
+      transform: translateY(-2px);
     }
 
     .hero-note {
@@ -114,6 +136,7 @@
       border: 1px solid #5a4c55;
       border-radius: 14px;
       background: #39343a;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     }
 
     .hero-note strong {
@@ -130,23 +153,31 @@
 
     .section-title {
       margin: 0 0 20px;
+      padding-left: 12px;
+      border-left: 4px solid #e9a9bf;
       font-size: 26px;
     }
 
     .kartlar {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
       gap: 18px;
-      flex-wrap: wrap;
       margin-bottom: 48px;
     }
 
     .urun-karti {
-      flex: 1 1 220px;
       min-width: 0;
       overflow: hidden;
       border: 1px solid #51474f;
       border-radius: 12px;
       background: #39343a;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .urun-karti:hover {
+      transform: translateY(-4px);
+      border-color: #e9a9bf;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
     }
 
     .urun-gorsel {
@@ -154,6 +185,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      background-image: linear-gradient(160deg, rgba(255, 255, 255, 0.25), rgba(0, 0, 0, 0.12));
       color: rgba(255, 255, 255, 0.86);
       font-size: 14px;
       letter-spacing: 1px;
@@ -191,20 +223,61 @@
       font-weight: bold;
     }
 
-    .kartdetay {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 120px;
+      grid-template-areas:
+        "buyuk buyuk sag1"
+        "buyuk buyuk sag2"
+        "alt1  alt2  alt2";
+      gap: 14px;
       margin-bottom: 48px;
     }
 
-    .bilgiler {
-      flex: 2 1 420px;
+    .galeri-kutu {
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background-image: linear-gradient(160deg, rgba(255, 255, 255, 0.25), rgba(0, 0, 0, 0.12));
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 14px;
+      letter-spacing: 1px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .galeri-kutu:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .g-buyuk { grid-area: buyuk; background-color: rgb(235, 162, 236); }
+    .g-sag1  { grid-area: sag1;  background-color: rgb(133, 200, 245); }
+    .g-sag2  { grid-area: sag2;  background-color: rgb(255, 120, 120); }
+    .g-alt1  { grid-area: alt1;  background-color: rgb(160, 210, 160); }
+    .g-alt2  { grid-area: alt2;  background-color: rgb(240, 200, 130); }
+
+ 
+    .kartdetay {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .bilgiler,
+    .sidebar {
       min-width: 0;
       padding: 25px;
       border: 1px solid #51474f;
       border-radius: 12px;
       background: #39343a;
+    }
+
+    .sidebar {
+      border-top: 3px solid #e9a9bf;
     }
 
     .bilgiler h2,
@@ -218,15 +291,6 @@
       color: #d6cfd3;
     }
 
-    .sidebar {
-      flex: 1 1 240px;
-      min-width: 0;
-      padding: 25px;
-      border: 1px solid #51474f;
-      border-radius: 12px;
-      background: #39343a;
-    }
-
     .sidebar ul {
       margin: 0;
       padding-left: 19px;
@@ -237,15 +301,66 @@
       margin: 8px 0;
     }
 
+    .sidebar li::marker {
+      color: #f4b5ca;
+    }
+
+
     .footer {
-      padding: 22px 24px;
+      padding: 32px 0 22px;
+      border-top: 1px solid #51474f;
       background: #39343a;
       color: #c9c0c6;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: 24px;
+    }
+
+    .footer-grid h3 {
+      margin: 0 0 8px;
+      color: #f4b5ca;
+      font-size: 16px;
+    }
+
+    .footer-grid p {
+      margin: 0;
+    }
+
+    .footer-alt {
+      margin: 24px 0 0;
+      padding-top: 16px;
+      border-top: 1px solid #51474f;
+      font-size: 13px;
       text-align: center;
     }
 
-    .footer p {
-      margin: 0;
+
+    @media (max-width: 760px) {
+      .kartdetay {
+        grid-template-columns: 1fr;
+      }
+
+      .galeri {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+          "buyuk buyuk"
+          "sag1  sag2"
+          "alt1  alt1"
+          "alt2  alt2";
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
     }
   </style>
 </head>
@@ -255,6 +370,7 @@
       <a class="logo" href="#">BANNER kısmı burası logo da ekleriz buraya</a>
       <nav class="menu">
         <a href="#urunler">Ürünler</a>
+        <a href="#galeri">Galeri</a>
         <a href="#bilgi">Bilgiler</a>
         <a href="#iletisim">İletişim</a>
       </nav>
@@ -308,6 +424,17 @@
       </div>
     </section>
 
+    <section class="kutu" id="galeri">
+      <h2 class="section-title">Galeri (başlığı sonra değiştiririz)</h2>
+      <div class="galeri">
+        <div class="galeri-kutu g-buyuk">BÜYÜK GÖRSEL</div>
+        <div class="galeri-kutu g-sag1">GÖRSEL 2</div>
+        <div class="galeri-kutu g-sag2">GÖRSEL 3</div>
+        <div class="galeri-kutu g-alt1">GÖRSEL 4</div>
+        <div class="galeri-kutu g-alt2">GÖRSEL 5</div>
+      </div>
+    </section>
+
     <section class="kartdetay kutu" id="bilgi">
       <article class="bilgiler">
         <h2>Bilgiler</h2>
@@ -330,7 +457,23 @@
   </main>
 
   <footer class="footer" id="iletisim">
-    <p>İletişim bilgileri ekleriz veya farklı şeyler yazarız iletişim için farklı bir sayfa ekleyebiliriz beraber karar verelim.</p>
+    <div class="kutu">
+      <div class="footer-grid">
+        <div>
+          <h3>İletişim</h3>
+          <p>numara ve mail buraya gelecek</p>
+        </div>
+        <div>
+          <h3>Sosyal medya</h3>
+          <p>hesap adları sonra eklenecek</p>
+        </div>
+        <div>
+          <h3>Çalışma saatleri</h3>
+          <p>saatler müşteriden alınacak</p>
+        </div>
+      </div>
+      <p class="footer-alt">Telif / alt yazı buraya, ayrı iletişim sayfası kararını birlikte veririz.</p>
+    </div>
   </footer>
 </body>
 </html>

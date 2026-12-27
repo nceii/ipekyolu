@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ürünler | İpekyolu Tekstil Atölyesi</title>
+<meta name="description" content="Bursa'da el tezgâhında dokunan eşarp ve şallar.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="kutu">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" width="72" height="72" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#d5a84a" stroke-width="2"/><path d="M42 16C20 14 18 30 32 32S44 50 22 48" fill="none" stroke="#f4b5ca" stroke-width="5" stroke-linecap="round"/><path d="M14 26h36M14 38h36" stroke="#d5a84a" stroke-width="1.5" opacity=".7"/></svg><span>İpekyolu<small>Tekstil Atölyesi</small></span></a>
+    <nav><a href="index.html">Ana sayfa</a><a href="urunler.html" aria-current="page">Ürünler</a><a href="atolye.html">Atölyemiz</a><a href="bakim.html">Bakım rehberi</a><a href="iletisim.html">Sipariş ve iletişim</a><a href="en.html">English</a></nav>
+    <p class="not">Bursa’da el tezgâhında dokunur.<br>Her parça tek.</p>
+  </div>
+</header>
+<main class="kutu">
+<section id="urunler">
+    <h2>Atölyeden seçtiklerimiz</h2>
+    <div class="filtre" role="group" aria-label="Ürünleri filtrele"><button data-f="" aria-pressed="true">Tümü</button><button data-f="Eşarp" aria-pressed="false">Eşarplar</button><button data-f="Şal" aria-pressed="false">Şallar</button><button data-f="Fular" aria-pressed="false">Fular</button></div>
+    <div class="araclar"><label>Ara<input id="ara" type="search" placeholder="Örn. firuze"></label><label>Bütçe<select id="butce"><option value="">Tümü</option><option value="1000">1.000 TL’ye kadar</option><option value="2000">2.000 TL’ye kadar</option><option value="2500">2.500 TL’ye kadar</option></select></label><label>Sırala<select id="sirala"><option value="0">Önerilen</option><option value="1">Önce uygun fiyat</option><option value="-1">Önce yüksek fiyat</option></select></label></div>
+    <p id="sonuc" role="status"></p>
+    <div class="kartlar">
+      <article class="kart">
+        <img src="images/bursaipegi.jpg" alt="El dokuması Bursa İpeği Eşarp">
+        <h3>Bursa İpeği Eşarp</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Bordo-altın, 90×90 cm</p>
+        <p class="fiyat">1.850 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Bursa%20%C4%B0pe%C4%9Fi%20E%C5%9Farp%20%28Bordo-alt%C4%B1n%2C%201.850%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Bursa İpeği Eşarp için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/kozahansal.jpg" alt="El dokuması Kozahan Şal">
+        <h3>Kozahan Şal</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Krem, 70×190 cm</p>
+        <p class="fiyat">2.400 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Kozahan%20%C5%9Eal%20%28Krem%2C%202.400%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Kozahan Şal için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/yesilturbe.jpg" alt="El dokuması Yeşil Türbe Eşarp">
+        <h3>Yeşil Türbe Eşarp</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Firuze, 90×90 cm</p>
+        <p class="fiyat">1.850 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Ye%C5%9Fil%20T%C3%BCrbe%20E%C5%9Farp%20%28Firuze%2C%201.850%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Yeşil Türbe Eşarp için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/uludagsal.jpg" alt="El dokuması Uludağ Şal">
+        <h3>Uludağ Şal</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Gri-lacivert, 70×190 cm</p>
+        <p class="fiyat">2.600 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Uluda%C4%9F%20%C5%9Eal%20%28Gri-lacivert%2C%202.600%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Uludağ Şal için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/minifular.jpg" alt="El dokuması Mini Fular">
+        <h3>Mini Fular</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Karışık renk, 50×50 cm</p>
+        <p class="fiyat">750 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Mini%20Fular%20%28Kar%C4%B1%C5%9F%C4%B1k%20renk%2C%20750%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Mini Fular için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/izniklaleesarp.jpg" alt="El dokuması İznik Lale Eşarp">
+        <h3>İznik Lale Eşarp</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Beyaz-mavi, 90×90 cm</p>
+        <p class="fiyat">1.900 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20%C4%B0znik%20Lale%20E%C5%9Farp%20%28Beyaz-mavi%2C%201.900%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="İznik Lale Eşarp için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/erguvansal.jpg" alt="El dokuması Erguvan Şal">
+        <h3>Erguvan Şal</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Mor-pembe, 70×190 cm</p>
+        <p class="fiyat">2.500 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Erguvan%20%C5%9Eal%20%28Mor-pembe%2C%202.500%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Erguvan Şal için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/zeytindaliesarp.jpg" alt="El dokuması Zeytin Dalı Eşarp">
+        <h3>Zeytin Dalı Eşarp</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Zeytin yeşili, 90×90 cm</p>
+        <p class="fiyat">1.850 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Zeytin%20Dal%C4%B1%20E%C5%9Farp%20%28Zeytin%20ye%C5%9Fili%2C%201.850%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Zeytin Dalı Eşarp için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/gunbatimisal.jpg" alt="El dokuması Gün Batımı Şal">
+        <h3>Gün Batımı Şal</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Turuncu-mercan, 70×190 cm</p>
+        <p class="fiyat">2.450 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20G%C3%BCn%20Bat%C4%B1m%C4%B1%20%C5%9Eal%20%28Turuncu-mercan%2C%202.450%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Gün Batımı Şal için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/gecemavisisal.jpg" alt="El dokuması Gece Mavisi Şal">
+        <h3>Gece Mavisi Şal</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Lacivert-altın, 70×190 cm</p>
+        <p class="fiyat">2.700 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Gece%20Mavisi%20%C5%9Eal%20%28Lacivert-alt%C4%B1n%2C%202.700%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Gece Mavisi Şal için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/gulkurusufular.jpg" alt="El dokuması Gül Kurusu Fular">
+        <h3>Gül Kurusu Fular</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Gül kurusu, 50×50 cm</p>
+        <p class="fiyat">750 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20G%C3%BCl%20Kurusu%20Fular%20%28G%C3%BCl%20kurusu%2C%20750%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Gül Kurusu Fular için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+      <article class="kart">
+        <img src="images/nanefular.jpg" alt="El dokuması Nane Fular">
+        <h3>Nane Fular</h3>
+        <button class="detay" type="button">Yakından bak</button>
+        <p>Nane-krem, 50×50 cm</p>
+        <p class="fiyat">750 TL</p>
+        <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20Nane%20Fular%20%28Nane-krem%2C%20750%20TL%29%20ile%20ilgileniyorum." target="_blank" rel="noopener" aria-label="Nane Fular için WhatsApp'tan yazın">WhatsApp'tan yaz</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer id="iletisim">
+  <div class="kutu">
+    <h2 style="margin-top:0">Beğendiğiniz bir parça mı var?</h2>
+    <a class="button" href="https://wa.me/905000000000?text=Merhaba%2C%20%C3%BCr%C3%BCnleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yaz</a>
+    <p>Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener">hesabımız</a></p>
+    <p>© 2026 İpekyolu Tekstil Atölyesi</p>
+  </div>
+</footer>
+<dialog id="pencere" aria-labelledby="pb"><img alt=""><h3 id="pb"></h3><p></p><a class="button" target="_blank" rel="noopener">WhatsApp'tan yaz</a> <form method="dialog"><button class="detay">Kapat</button></form></dialog>
+<a id="gonder" class="button" target="_blank" rel="noopener" hidden></a>
+<script src="script.js"></script>
+</body>
+</html>
